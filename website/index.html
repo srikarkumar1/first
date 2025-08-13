@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Acme — Modern Starter Website</title>
+    <meta name="description" content="A fast, responsive starter website built with semantic HTML, modern CSS, and zero build tools." />
+    <meta property="og:title" content="Acme — Modern Starter Website" />
+    <meta property="og:description" content="A fast, responsive starter website built with semantic HTML, modern CSS, and zero build tools." />
+    <meta property="og:type" content="website" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='0.9em' font-size='90'%3E%F0%9F%94%A5%3C/text%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" role="banner">
+      <div class="container header-inner">
+        <a class="brand" href="#home" aria-label="Acme home">Acme</a>
+
+        <nav class="nav" aria-label="Primary">
+          <button class="menu-button" aria-expanded="false" aria-controls="mobile-nav" data-menu-button>
+            <span class="menu-icon" aria-hidden="true"></span>
+            <span class="menu-label">Menu</span>
+          </button>
+
+          <ul class="nav-links" data-desktop-nav>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+
+          <div id="mobile-nav" class="mobile-nav" hidden data-mobile-nav>
+            <ul>
+              <li><a href="#features">Features</a></li>
+              <li><a href="#pricing">Pricing</a></li>
+              <li><a href="#faq">FAQ</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+        </nav>
+
+        <a class="btn btn-small btn-ghost" href="#contact">Get started</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="home" class="section hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow">Introducing Acme</p>
+            <h1 class="hero-title">Build beautiful websites, blazingly fast</h1>
+            <p class="hero-subtitle">
+              A clean, accessible starter with no build step. Drop into any stack, customize, and ship.
+            </p>
+            <div class="hero-ctas">
+              <a class="btn btn-primary" href="#contact">Get started</a>
+              <a class="btn btn-ghost" href="#features">See features</a>
+            </div>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+            <div class="card-preview">
+              <div class="card-row">
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+              </div>
+              <div class="card-body">
+                <div class="skeleton skeleton-title"></div>
+                <div class="skeleton skeleton-line"></div>
+                <div class="skeleton skeleton-line"></div>
+                <div class="skeleton skeleton-line short"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="section features">
+        <div class="container">
+          <h2 class="section-title">Everything you need</h2>
+          <p class="section-subtitle">Designed to cover the 80% that matters, with room to grow.</p>
+          <div class="grid features-grid">
+            <article class="feature">
+              <div class="feature-icon" aria-hidden="true">⚡</div>
+              <h3>Fast by default</h3>
+              <p>Minimal assets, optimized layout, and zero JavaScript for core interactions.</p>
+            </article>
+            <article class="feature">
+              <div class="feature-icon" aria-hidden="true">🛠️</div>
+              <h3>Easy to customize</h3>
+              <p>Simple, readable CSS variables and utility classes make it yours quickly.</p>
+            </article>
+            <article class="feature">
+              <div class="feature-icon" aria-hidden="true">🧩</div>
+              <h3>Composable sections</h3>
+              <p>Mix and match sections like hero, features, pricing, and contact.</p>
+            </article>
+            <article class="feature">
+              <div class="feature-icon" aria-hidden="true">🔒</div>
+              <h3>Accessible</h3>
+              <p>Semantic HTML, focus styles, and keyboard-friendly navigation.</p>
+            </article>
+            <article class="feature">
+              <div class="feature-icon" aria-hidden="true">📱</div>
+              <h3>Responsive</h3>
+              <p>Looks great on phones, tablets, and desktops without extra work.</p>
+            </article>
+            <article class="feature">
+              <div class="feature-icon" aria-hidden="true">🌙</div>
+              <h3>Polished visuals</h3>
+              <p>Subtle glassmorphism, soft shadows, and tasteful gradients.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing" class="section pricing">
+        <div class="container">
+          <h2 class="section-title">Simple pricing</h2>
+          <p class="section-subtitle">Start free and scale when you need more.</p>
+          <div class="grid pricing-grid">
+            <article class="plan">
+              <h3 class="plan-name">Starter</h3>
+              <p class="plan-price">$0<span>/mo</span></p>
+              <ul class="plan-features">
+                <li>All core sections</li>
+                <li>Email support</li>
+                <li>Basic analytics</li>
+              </ul>
+              <a class="btn btn-ghost" href="#contact">Choose Starter</a>
+            </article>
+            <article class="plan featured">
+              <div class="plan-badge">Popular</div>
+              <h3 class="plan-name">Pro</h3>
+              <p class="plan-price">$18<span>/mo</span></p>
+              <ul class="plan-features">
+                <li>Everything in Starter</li>
+                <li>Priority support</li>
+                <li>Advanced components</li>
+              </ul>
+              <a class="btn btn-primary" href="#contact">Choose Pro</a>
+            </article>
+            <article class="plan">
+              <h3 class="plan-name">Business</h3>
+              <p class="plan-price">$49<span>/mo</span></p>
+              <ul class="plan-features">
+                <li>Everything in Pro</li>
+                <li>Team collaboration</li>
+                <li>Custom integration help</li>
+              </ul>
+              <a class="btn btn-ghost" href="#contact">Choose Business</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="section faq">
+        <div class="container">
+          <h2 class="section-title">Frequently asked questions</h2>
+          <div class="faq-items">
+            <details>
+              <summary>Can I use this in a commercial project?</summary>
+              <p>Yes. Customize and deploy as you like.</p>
+            </details>
+            <details>
+              <summary>Do I need any build tools?</summary>
+              <p>No. It is a static site using standard HTML, CSS, and JS.</p>
+            </details>
+            <details>
+              <summary>How do I deploy?</summary>
+              <p>Host the folder on any static host (Netlify, Vercel, GitHub Pages, S3, etc.).</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact">
+        <div class="container contact-inner">
+          <div class="contact-copy">
+            <h2 class="section-title">Let's work together</h2>
+            <p class="section-subtitle">Tell us about your project and we'll get back within 1 business day.</p>
+          </div>
+          <form class="contact-form" novalidate>
+            <div class="form-row">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="Jane Doe" required />
+            </div>
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="jane@example.com" required />
+            </div>
+            <div class="form-row">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="What are you building?" required></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">Send message</button>
+            <p class="form-note">No spam. We'll never share your email.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Acme. All rights reserved.</p>
+        <ul class="footer-links">
+          <li><a href="#">Terms</a></li>
+          <li><a href="#">Privacy</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <div class="toast" role="status" aria-live="polite" aria-atomic="true" hidden></div>
+
+    <script defer src="./script.js"></script>
+  </body>
+</html>
